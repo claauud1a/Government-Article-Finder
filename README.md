@@ -15,7 +15,7 @@ The user interface was designed to make searching for government articles simple
 Users can enter a keyword, select a government website, and
 choose how many pages to search.
 
-![Article Finder Interface](screenshots/article-finder.png)
+![Article Finder Interface](screenshots/UI.png)
 
 
 ## Features
