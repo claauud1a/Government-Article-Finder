@@ -8,6 +8,16 @@ The program organizes the results into Excel spreadsheets and saves individual a
 
 I also developed a web interface to make the search process more user-friendly.
 
+## User Interface
+
+The user interface was designed to make searching for government articles simple.
+
+Users can enter a keyword, select a government website, and
+choose how many pages to search.
+
+![Article Finder Interface](screenshots/article-finder.png)
+
+
 ## Features
 
 - Search FTC articles using custom keywords.
